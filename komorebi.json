@@ -1,0 +1,62 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.41/schema.json",
+  "app_specific_configuration_path": "$Env:USERPROFILE/applications.json",
+  "window_hiding_behaviour": "Cloak",
+  "cross_monitor_move_behaviour": "Insert",
+  "default_workspace_padding": 0,
+  "default_container_padding": 5,
+  "border": false,
+  "border_offset": -1,
+  "theme": {
+    "palette": "Base16",
+    "name": "Ashes",
+    "unfocused_border": "Base03",
+    "bar_accent": "Base0D"
+  },
+  "mouse_follows_focus": false,
+  "display_index_preferences": {
+    "0": "W1LMDW015033",
+    "1": "AUS275B-5&e6af7ec&0&UID4355",
+    "2": "0000001287906",
+    "3": "PHL0000-5&e6af7ec&0&UID4354"
+  },
+  "monitors": [
+    {
+      "workspaces": [
+        {
+          "name": "I",
+          "layout": "RightMainVerticalStack",
+          "layout_options": {
+            "column_ratios": [
+              0.60,
+              0.20
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "II",
+          "layout": "Rows"
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "III",
+          "layout": "VerticalStack"
+        }
+      ]
+    },
+    {
+      "workspaces": [
+        {
+          "name": "IV"
+    }
+      ]
+    }
+  ]
+}
